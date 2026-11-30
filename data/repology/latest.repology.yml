@@ -14,9 +14,9 @@
   srcname: firebase-tools-bin
   binname: firebase-tools-bin
   visiblename: firebase-tools-bin
-  version: 15.36.0
-  origversion: 15.36.0-1
-  status: outdated
+  version: 15.37.0
+  origversion: 15.37.0-1
+  status: newest
   summary: The Firebase Command Line Tools (bundled official standalone binary)
   maintainers:
     - attakei@aur
