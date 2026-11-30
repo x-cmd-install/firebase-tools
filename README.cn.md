@@ -47,7 +47,7 @@ x install firebase-tools
 
 ## 流行度
 
-- **Star**: 4,494 · **Fork**: 1,290 · **开放 issue**: 4,634 · **贡献者**: 424
+- **Star**: 4,496 · **Fork**: 1,290 · **开放 issue**: 4,634 · **贡献者**: 424
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install firebase-tools
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 67 | 72 | 16 | 22 | 110 |
-| last60d | 2026-09-30 | 8 | 157 | 104 | 37 | 43 | 232 |
-| 90d | 2026-08-31 | 14 | 293 | 124 | 57 | 57 | 342 |
-| last180d | 2026-06-02 | 36 | 505 | 201 | 120 | 78 | 577 |
-| 360d | 2025-12-04 | 62 | 925 | 342 | 312 | 115 | 1015 |
-| last720d | 2024-12-09 | 100 | 1687 | 452 | 697 | 187 | 1833 |
+| 30d | 2026-10-31 | 3 | 67 | 72 | 16 | 22 | 68 |
+| last60d | 2026-10-01 | 7 | 154 | 104 | 37 | 41 | 200 |
+| 90d | 2026-09-01 | 14 | 289 | 124 | 57 | 57 | 312 |
+| last180d | 2026-06-03 | 36 | 503 | 201 | 118 | 78 | 565 |
+| 360d | 2025-12-05 | 61 | 920 | 341 | 312 | 115 | 1005 |
+| last720d | 2024-12-10 | 100 | 1686 | 452 | 696 | 187 | 1830 |
 
 ## Release 资产
 
@@ -73,6 +73,15 @@ x install firebase-tools
 | [firebase-tools-macos](https://github.com/firebase/firebase-tools/releases/download/v15.37.0/firebase-tools-macos) | 259.0 MiB | `native/darwin/x64` |
 | [firebase-tools-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.37.0/firebase-tools-win.exe) | 245.0 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/firebase-tools) 上共有 **11** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `15.37.0` | ✅ latest |
+| Nix unstable | `15.37.0` | ✅ latest |
+
 ## 改进这些数据
 
 firebase-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `firebase-tools` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -82,4 +91,4 @@ firebase-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:06:28Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T07:58:41Z._
