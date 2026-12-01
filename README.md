@@ -14,11 +14,11 @@ x install firebase-tools
 
 ## Code insight
 
-Total: **395,468** lines of code across **1795** files in the top 5 languages.
+Total: **396,560** lines of code across **1796** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 263,416 | 21,605 | 30,684 | 1557 |
+| TypeScript | 264,508 | 21,638 | 30,788 | 1558 |
 | Json | 125,235 | 0 | 6 | 140 |
 | JavaScript | 2,004 | 808 | 330 | 40 |
 | Tsx | 1,757 | 32 | 120 | 28 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.37.0` (2026-11-19)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-01
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,496 · **Forks**: 1,290 · **Open issues**: 4,634 · **Contributors**: 424
+- **Stars**: 4,496 · **Forks**: 1,291 · **Open issues**: 4,636 · **Contributors**: 425
 
 ## Totals (cumulative)
 
-- **Releases**: 521 · **Merged PRs**: 5127 · **Open PRs**: 613 · **Closed issues**: 4133 · **Open issues**: 501 · **Commits**: 7061
+- **Releases**: 521 · **Merged PRs**: 5132 · **Open PRs**: 619 · **Closed issues**: 4135 · **Open issues**: 501 · **Commits**: 7066
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 67 | 72 | 16 | 22 | 68 |
-| last60d | 2026-10-01 | 7 | 154 | 104 | 37 | 41 | 200 |
-| 90d | 2026-09-01 | 14 | 289 | 124 | 57 | 57 | 312 |
-| last180d | 2026-06-03 | 36 | 503 | 201 | 118 | 78 | 565 |
-| 360d | 2025-12-05 | 61 | 920 | 341 | 312 | 115 | 1005 |
-| last720d | 2024-12-10 | 100 | 1686 | 452 | 696 | 187 | 1830 |
+| 30d | 2026-11-01 | 3 | 71 | 78 | 17 | 23 | 73 |
+| last60d | 2026-10-02 | 7 | 157 | 109 | 38 | 41 | 205 |
+| 90d | 2026-09-02 | 14 | 288 | 131 | 57 | 58 | 317 |
+| last180d | 2026-06-04 | 35 | 506 | 207 | 119 | 78 | 570 |
+| 360d | 2025-12-06 | 61 | 925 | 347 | 313 | 116 | 1010 |
+| last720d | 2024-12-11 | 100 | 1689 | 458 | 696 | 188 | 1835 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for firebase-tools lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:58:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:51:21Z._
