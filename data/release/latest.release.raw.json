@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/firebase/firebase-tools/releases/450675251",
-  "assets_url": "https://api.github.com/repos/firebase/firebase-tools/releases/450675251/assets",
-  "upload_url": "https://uploads.github.com/repos/firebase/firebase-tools/releases/450675251/assets{?name,label}",
-  "html_url": "https://github.com/firebase/firebase-tools/releases/tag/v15.37.0",
-  "id": 450675251,
+  "url": "https://api.github.com/repos/firebase/firebase-tools/releases/467990397",
+  "assets_url": "https://api.github.com/repos/firebase/firebase-tools/releases/467990397/assets",
+  "upload_url": "https://uploads.github.com/repos/firebase/firebase-tools/releases/467990397/assets{?name,label}",
+  "html_url": "https://github.com/firebase/firebase-tools/releases/tag/v15.38.1",
+  "id": 467990397,
   "author": {
     "login": "google-oss-bot",
     "id": 26440463,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAOsFPM4a3MIz",
-  "tag_name": "v15.37.0",
+  "node_id": "RE_kwDOAOsFPM4b5Pd9",
+  "tag_name": "v15.38.1",
   "target_commitish": "main",
-  "name": "v15.37.0",
+  "name": "v15.38.1",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-11-18T23:18:03Z",
-  "updated_at": "2026-11-19T02:43:00Z",
-  "published_at": "2026-11-19T02:43:00Z",
+  "created_at": "2026-12-03T15:59:38Z",
+  "updated_at": "2026-12-03T16:13:51Z",
+  "published_at": "2026-12-03T16:13:51Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/765403294",
-      "id": 765403294,
-      "node_id": "RA_kwDOAOsFPM4tnyCe",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827939304",
+      "id": 827939304,
+      "node_id": "RA_kwDOAOsFPM4xWVno",
       "name": "firebase-tools-instant-win.exe",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 256923993,
-      "digest": "sha256:16f148096c537115e2036d242f5923ba9586c9b3ffca25da804249ea2074237e",
-      "download_count": 7690,
-      "created_at": "2026-11-18T23:27:42Z",
-      "updated_at": "2026-11-18T23:27:52Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.37.0/firebase-tools-instant-win.exe"
+      "size": 318541961,
+      "digest": "sha256:67d8c389bee4b8f6d2e0a13c818cf2791f7014d95876c5391ba6d98cf2154c7f",
+      "download_count": 213,
+      "created_at": "2026-12-03T16:08:30Z",
+      "updated_at": "2026-12-03T16:08:41Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-instant-win.exe"
     },
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/765404061",
-      "id": 765404061,
-      "node_id": "RA_kwDOAOsFPM4tnyOd",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827940472",
+      "id": 827940472,
+      "node_id": "RA_kwDOAOsFPM4xWV54",
       "name": "firebase-tools-linux",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 269116764,
-      "digest": "sha256:f646ce0464f8d501441c88013bcb369c433630951d920afdc8b7023dcce40319",
-      "download_count": 20075,
-      "created_at": "2026-11-18T23:27:58Z",
-      "updated_at": "2026-11-18T23:28:10Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.37.0/firebase-tools-linux"
+      "size": 299598621,
+      "digest": "sha256:46852e021161ae0207cd880c08b21cb312747522643b14fee4126b5810803428",
+      "download_count": 632,
+      "created_at": "2026-12-03T16:08:47Z",
+      "updated_at": "2026-12-03T16:09:01Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-linux"
     },
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/765404892",
-      "id": 765404892,
-      "node_id": "RA_kwDOAOsFPM4tnybc",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827941790",
+      "id": 827941790,
+      "node_id": "RA_kwDOAOsFPM4xWWOe",
       "name": "firebase-tools-macos",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 271565252,
-      "digest": "sha256:cfb266b627d95d1a6515d1ab0f1b1df69f10aaac398f79f571aeb6cf51d07606",
-      "download_count": 14151,
-      "created_at": "2026-11-18T23:28:15Z",
-      "updated_at": "2026-11-18T23:28:27Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.37.0/firebase-tools-macos"
+      "size": 295379509,
+      "digest": "sha256:26f8ec5957dc7a6704f0971d9e3bf308b6057b479d6461453aab7743a45775a3",
+      "download_count": 514,
+      "created_at": "2026-12-03T16:09:08Z",
+      "updated_at": "2026-12-03T16:09:22Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-macos"
     },
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/765405863",
-      "id": 765405863,
-      "node_id": "RA_kwDOAOsFPM4tnyqn",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827943086",
+      "id": 827943086,
+      "node_id": "RA_kwDOAOsFPM4xWWiu",
       "name": "firebase-tools-win.exe",
       "label": "",
       "uploader": {
@@ -173,27 +173,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 256924000,
-      "digest": "sha256:56c87b28c656c0bfd01ee746ff30e72a021b4ffd90edf2a269cb79d3e7416710",
-      "download_count": 1851,
-      "created_at": "2026-11-18T23:28:33Z",
-      "updated_at": "2026-11-18T23:28:43Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.37.0/firebase-tools-win.exe"
+      "size": 318541928,
+      "digest": "sha256:4cb75573ba9baefd25fe3f90aedd52ca8f6a9b8dac76b67448c39bb5d3bb9320",
+      "download_count": 94,
+      "created_at": "2026-12-03T16:09:28Z",
+      "updated_at": "2026-12-03T16:09:43Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-win.exe"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/firebase/firebase-tools/tarball/v15.37.0",
-  "zipball_url": "https://api.github.com/repos/firebase/firebase-tools/zipball/v15.37.0",
-  "body": "- Updated `@modelcontextprotocol/sdk` to 1.32.2, `undici` to 6.29.1 and `proxy-addr` to 2.0.8 to resolve critical and high severity security advisories.\r\n- Added support for the Node.js 26 runtime (Preview) for Cloud Functions. (#11393)\r\n- Fixed `firebase deploy --dry-run` creating a missing Firestore database. A dry run now reports which database a deploy would create, and where. (#11491)\r\n- Added an optional `filterExpression` parameter to the Crashlytics MCP `get_report` tool to filter reports by custom keys.\r\n- Fixed 2nd gen functions staying uncallable after their first deploy failed, because later deploys never set the invoker. (#8984)\r\n- Updated Pub/Sub emulator to version 0.8.38.\r\n- Fixed `crashlytics:heapdumps` commands accepting `--app` IDs that do not belong to the target Firebase project.\r\n- Fixed `crashlytics:heapdumps:enable` bypassing the confirmation prompt without `--force` in non-interactive environments.\r\n- Warned when `crashlytics:heapdumps:enable` reuses an existing Cloud Storage bucket whose location differs from `--location` instead of silently ignoring the requested location.\r\n- Fixed `crashlytics:heapdumps:status --json` omitting `heapDumpCollectionEnabled` when disabled, removed duplicated default location text in `crashlytics:heapdumps:enable --help`, and surfaced Cloud Storage API error details when bucket creation fails.\r\n- Fixed `crashlytics:heapdumps:enable` printing an invalid Firebase Console Crashlytics URL by linking to `/crashlytics/app/android:<packageName>/issues` instead of the GMP App ID.\r\n- Scoped Crashlytics service agent `roles/storage.objectCreator` access to the dedicated heap dump Cloud Storage bucket and enabled Uniform Bucket-Level Access and enforced Public Access Prevention in `crashlytics:heapdumps:enable`.\r\n- Updated the Firebase SQL Connect local toolkit to v3.4.28, which includes the following changes:\r\n  - Fixed a bug where singular lookup queries using server value key expressions (such as `id_expr`) did not trigger realtime subscription updates or client-side cache tracking when returning `null`.\r\n  - Declare and export enums selected only inside nested relations in generated JS and Admin Node SDKs.\r\n- Fixed deploying a 2nd gen scheduled function to a region without Cloud Scheduler: the deploy now fails before creating the function, and `functions:delete` can remove a function left behind by an earlier deploy. (#11453)\r\n- Restricted cross-origin access on the Cloud Functions emulator `/backends` endpoint to the active Emulator UI origin.",
-  "reactions": {
-    "url": "https://api.github.com/repos/firebase/firebase-tools/releases/450675251/reactions",
-    "total_count": 2,
-    "+1": 0,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 2,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/firebase/firebase-tools/tarball/v15.38.1",
+  "zipball_url": "https://api.github.com/repos/firebase/firebase-tools/zipball/v15.38.1",
+  "body": "- Fixed missing Firepit assets from 15.38.0 release."
 }
