@@ -14,12 +14,12 @@ x install firebase-tools
 
 ## 代码洞察
 
-合计: **398,202** 行代码（覆盖前 5 种语言、共 **1800** 个文件）。
+合计: **393,847** 行代码（覆盖前 5 种语言、共 **1800** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 266,772 | 21,751 | 31,089 | 1562 |
-| Json | 124,456 | 0 | 6 | 140 |
+| TypeScript | 266,874 | 21,753 | 31,108 | 1562 |
+| Json | 119,999 | 0 | 6 | 140 |
 | JavaScript | 2,004 | 808 | 330 | 40 |
 | Tsx | 1,757 | 32 | 120 | 28 |
 | Sh | 938 | 70 | 177 | 30 |
@@ -42,27 +42,27 @@ x install firebase-tools
 ## 发布
 
 - **最新版本**: `v15.38.1` (2026-12-03)
-- **最近提交**: 2026-12-04
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 4,500 · **Fork**: 1,296 · **开放 issue**: 4,647 · **贡献者**: 427
+- **Star**: 4,501 · **Fork**: 1,297 · **开放 issue**: 4,654 · **贡献者**: 428
 
 ## 累计统计
 
-- **发布数**: 523 · **已合并 PR**: 5158 · **开放 PR**: 631 · **已关闭 issue**: 4143 · **开放 issue**: 504 · **提交数**: 7092
+- **发布数**: 523 · **已合并 PR**: 5165 · **开放 PR**: 636 · **已关闭 issue**: 4144 · **开放 issue**: 510 · **提交数**: 7098
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 65 | 75 | 15 | 29 | 99 |
-| last60d | 2026-10-07 | 9 | 178 | 119 | 42 | 43 | 231 |
-| 90d | 2026-09-07 | 15 | 301 | 140 | 58 | 61 | 343 |
-| last180d | 2026-06-09 | 37 | 525 | 218 | 123 | 83 | 596 |
-| 360d | 2025-12-11 | 62 | 941 | 355 | 319 | 119 | 1036 |
-| last720d | 2024-12-16 | 100 | 1707 | 469 | 702 | 190 | 1849 |
+| 30d | 2026-11-08 | 4 | 72 | 81 | 16 | 34 | 87 |
+| last60d | 2026-10-09 | 8 | 180 | 124 | 40 | 49 | 201 |
+| 90d | 2026-09-09 | 15 | 301 | 145 | 57 | 67 | 328 |
+| last180d | 2026-06-11 | 37 | 520 | 221 | 122 | 88 | 572 |
+| 360d | 2025-12-13 | 62 | 947 | 361 | 317 | 125 | 1028 |
+| last720d | 2024-12-18 | 100 | 1714 | 475 | 702 | 196 | 1853 |
 
 ## Release 资产
 
@@ -73,6 +73,15 @@ x install firebase-tools
 | [firebase-tools-macos](https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-macos) | 281.7 MiB | `native/darwin/x64` |
 | [firebase-tools-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-win.exe) | 303.8 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/firebase-tools) 上共有 **12** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `15.38.1` | ✅ latest |
+| Nix unstable | `15.37.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 firebase-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `firebase-tools` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -82,4 +91,4 @@ firebase-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:12:55Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:46:52Z._
