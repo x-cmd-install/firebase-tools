@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/firebase/firebase-tools/releases/467990397",
-  "assets_url": "https://api.github.com/repos/firebase/firebase-tools/releases/467990397/assets",
-  "upload_url": "https://uploads.github.com/repos/firebase/firebase-tools/releases/467990397/assets{?name,label}",
-  "html_url": "https://github.com/firebase/firebase-tools/releases/tag/v15.38.1",
-  "id": 467990397,
+  "url": "https://api.github.com/repos/firebase/firebase-tools/releases/476016690",
+  "assets_url": "https://api.github.com/repos/firebase/firebase-tools/releases/476016690/assets",
+  "upload_url": "https://uploads.github.com/repos/firebase/firebase-tools/releases/476016690/assets{?name,label}",
+  "html_url": "https://github.com/firebase/firebase-tools/releases/tag/v15.39.0",
+  "id": 476016690,
   "author": {
     "login": "google-oss-bot",
     "id": 26440463,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAOsFPM4b5Pd9",
-  "tag_name": "v15.38.1",
+  "node_id": "RE_kwDOAOsFPM4cX3Ay",
+  "tag_name": "v15.39.0",
   "target_commitish": "main",
-  "name": "v15.38.1",
+  "name": "v15.39.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-03T15:59:38Z",
-  "updated_at": "2026-12-03T16:13:51Z",
-  "published_at": "2026-12-03T16:13:51Z",
+  "created_at": "2026-12-10T00:45:07Z",
+  "updated_at": "2026-12-10T00:55:44Z",
+  "published_at": "2026-12-10T00:55:44Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827939304",
-      "id": 827939304,
-      "node_id": "RA_kwDOAOsFPM4xWVno",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/858005541",
+      "id": 858005541,
+      "node_id": "RA_kwDOAOsFPM4zJCAl",
       "name": "firebase-tools-instant-win.exe",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 318541961,
-      "digest": "sha256:67d8c389bee4b8f6d2e0a13c818cf2791f7014d95876c5391ba6d98cf2154c7f",
-      "download_count": 3204,
-      "created_at": "2026-12-03T16:08:30Z",
-      "updated_at": "2026-12-03T16:08:41Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-instant-win.exe"
+      "size": 330937214,
+      "digest": "sha256:3c3436896c744a86d0597baed6ca4039f7250caf1526f5ec47cdd1b8f1034c65",
+      "download_count": 313,
+      "created_at": "2026-12-10T00:54:01Z",
+      "updated_at": "2026-12-10T00:54:14Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-instant-win.exe"
     },
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827940472",
-      "id": 827940472,
-      "node_id": "RA_kwDOAOsFPM4xWV54",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/858006248",
+      "id": 858006248,
+      "node_id": "RA_kwDOAOsFPM4zJCLo",
       "name": "firebase-tools-linux",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 299598621,
-      "digest": "sha256:46852e021161ae0207cd880c08b21cb312747522643b14fee4126b5810803428",
-      "download_count": 7350,
-      "created_at": "2026-12-03T16:08:47Z",
-      "updated_at": "2026-12-03T16:09:01Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-linux"
+      "size": 311987039,
+      "digest": "sha256:b568bc7390c8f323f55f18315f9f2838fa6627ae07fd8d5307585f522193a735",
+      "download_count": 735,
+      "created_at": "2026-12-10T00:54:18Z",
+      "updated_at": "2026-12-10T00:54:30Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-linux"
     },
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827941790",
-      "id": 827941790,
-      "node_id": "RA_kwDOAOsFPM4xWWOe",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/858006992",
+      "id": 858006992,
+      "node_id": "RA_kwDOAOsFPM4zJCXQ",
       "name": "firebase-tools-macos",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 295379509,
-      "digest": "sha256:26f8ec5957dc7a6704f0971d9e3bf308b6057b479d6461453aab7743a45775a3",
-      "download_count": 5406,
-      "created_at": "2026-12-03T16:09:08Z",
-      "updated_at": "2026-12-03T16:09:22Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-macos"
+      "size": 307767927,
+      "digest": "sha256:35673da161bc591936b5e721373b9fff035efe7f88b2325a0880667745efc4c0",
+      "download_count": 636,
+      "created_at": "2026-12-10T00:54:34Z",
+      "updated_at": "2026-12-10T00:54:44Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-macos"
     },
     {
-      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/827943086",
-      "id": 827943086,
-      "node_id": "RA_kwDOAOsFPM4xWWiu",
+      "url": "https://api.github.com/repos/firebase/firebase-tools/releases/assets/858007577",
+      "id": 858007577,
+      "node_id": "RA_kwDOAOsFPM4zJCgZ",
       "name": "firebase-tools-win.exe",
       "label": "",
       "uploader": {
@@ -173,15 +173,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 318541928,
-      "digest": "sha256:4cb75573ba9baefd25fe3f90aedd52ca8f6a9b8dac76b67448c39bb5d3bb9320",
-      "download_count": 885,
-      "created_at": "2026-12-03T16:09:28Z",
-      "updated_at": "2026-12-03T16:09:43Z",
-      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-win.exe"
+      "size": 330937221,
+      "digest": "sha256:90f09988975f44b7c4a17c9a0c4449e0479ff5087cb44cbb89d76d21a3de1bb7",
+      "download_count": 110,
+      "created_at": "2026-12-10T00:54:49Z",
+      "updated_at": "2026-12-10T00:55:00Z",
+      "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-win.exe"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/firebase/firebase-tools/tarball/v15.38.1",
-  "zipball_url": "https://api.github.com/repos/firebase/firebase-tools/zipball/v15.38.1",
-  "body": "- Fixed missing Firepit assets from 15.38.0 release."
+  "tarball_url": "https://api.github.com/repos/firebase/firebase-tools/tarball/v15.39.0",
+  "zipball_url": "https://api.github.com/repos/firebase/firebase-tools/zipball/v15.39.0",
+  "body": "- Made `firebase ailogic:*` CLI commands (`providers`, `config`, `templates`) and the `ailogic` deploy target (`firebase deploy --only ailogic`) publicly available by default.\r\n- Fixed `functions.ignore` patterns containing a `/`, such as `deployment/*`, so they match paths relative to the functions source directory, in both deploys and the Functions emulator. The emulator no longer matches patterns containing a `/` at any depth. (#8131)\r\n- Added `developerknowledge:documents:search`, `developerknowledge:documents:get`, and `developerknowledge:answer` commands for searching, retrieving, and querying Firebase and Google developer documentation via the Developer Knowledge API.\r\n- Fixed `firebase_init` MCP tool overwriting existing security rules files when rules content is not explicitly specified.\r\n- Deprecated Java versions below 25. Support will be dropped in Firebase CLI v16. Please upgrade to Java version 25 or above to continue using the emulators.\r\n- Fixed Cloud Run v2 function deployments (such as Dart functions) failing with an invalid argument error by using `service.ingress` instead of the unsupported `run.googleapis.com/ingress` annotation.\r\n- Updated `ws` to `^8.23.0` to resolve GHSA-37g9-w4hg-h9qr.\r\n- Updated `qs`, `fast-uri`, `ip-address` and `stream-json` to resolve moderate severity security advisories.\r\n- Updated `glob` to `^14.0.6` and transitive `minimatch` floors to `^11.0.8` to resolve `glob` and `minimatch` security advisories.\r\n- Updated `tar` override to `^8.1.2` in the `firebase-cli` Docker image to resolve `tar` security advisories.\r\n- Fixed CVE-2026-137199 by updating `cross-spawn` to `^7.1.2`.\r\n- Fixed `functions:secrets:set` and `functions:secrets:prune` not destroying unused versions of secrets created with v13.6.1 or later. In non-interactive mode, `functions:secrets:prune` now exits with an error when there are unused versions, unless `--force` is passed. (#11066)\r\n- The App Hosting emulator now uses a port set in `startCommand` instead of rejecting it, and errors if it differs from `emulators.apphosting.port`. (#11180)\r\n- Fixed `firebase deploy` skipping functions as unchanged when only their runtime changed in `firebase.json`. (#11597)\r\n- Fixed the `validate_security_rules` MCP tool for Realtime Database, which failed with `Invalid URL` and ignored `source_file`. (#11674)\r\n- Fixed Crashlytics MCP tools failing with \"requires a quota project\" when signed in with user credentials, by sending the app's project as `x-goog-user-project`. (#11545)\r\n- Added `--location` option to `crashlytics:setup` and `crashlytics:sourcemap:upload` to specify the region for interactions with Crashlytics.\r\n- Added `crashlytics:issues:get`, `crashlytics:events:list`, `crashlytics:events:get`, `crashlytics:reports:list`, and `crashlytics:reports:get` commands for viewing Crashlytics issues, events, and reports from the CLI.\r\n- Updated the Firebase SQL Connect local toolkit to v3.4.30."
 }
