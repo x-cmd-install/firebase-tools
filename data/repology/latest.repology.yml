@@ -14,8 +14,8 @@
   srcname: firebase-tools-bin
   binname: firebase-tools-bin
   visiblename: firebase-tools-bin
-  version: 15.38.1
-  origversion: 15.38.1-1
+  version: 15.39.0
+  origversion: 15.39.0-1
   status: newest
   summary: The Firebase Command Line Tools (bundled official standalone binary)
   maintainers:
@@ -25,7 +25,7 @@
 - repo: homebrew
   srcname: firebase-cli
   visiblename: firebase-cli
-  version: 15.38.1
+  version: 15.39.0
   origversion: null
   status: newest
   summary: Firebase command-line tools
@@ -115,8 +115,8 @@
   binnames:
     - firebase-tools
   visiblename: firebase-tools
-  version: 15.38.1
-  origversion: 15.38.1-1mamba
+  version: 15.39.0
+  origversion: 15.39.0-1mamba
   status: newest
   summary: Command-Line Interface for Firebase
   maintainers:
@@ -129,7 +129,7 @@
   subrepo: main
   binname: firebase
   visiblename: firebase
-  version: 15.38.1
+  version: 15.39.0
   origversion: null
   status: newest
   licenses:
