@@ -1,10 +1,17 @@
+- repo: homebrew
+  srcname: firebase-cli
+  visiblename: firebase-cli
+  version: 15.39.0
+  origversion: null
+  status: outdated
+  summary: Firebase command-line tools
 - repo: aur
   srcname: firebase-tools
   binname: firebase-tools
   visiblename: firebase-tools
-  version: 15.36.0
-  origversion: 15.36.0-1
-  status: outdated
+  version: 15.40.0
+  origversion: 15.40.0-1
+  status: newest
   summary: The Firebase Command Line Tools
   maintainers:
     - 0x9fff00@aur
@@ -16,19 +23,12 @@
   visiblename: firebase-tools-bin
   version: 15.39.0
   origversion: 15.39.0-1
-  status: newest
+  status: outdated
   summary: The Firebase Command Line Tools (bundled official standalone binary)
   maintainers:
     - attakei@aur
   licenses:
     - MIT
-- repo: homebrew
-  srcname: firebase-cli
-  visiblename: firebase-cli
-  version: 15.39.0
-  origversion: null
-  status: newest
-  summary: Firebase command-line tools
 - repo: nix_stable_24_05
   srcname: firebase-tools
   visiblename: firebase-tools
@@ -101,7 +101,7 @@
 - repo: nix_unstable
   srcname: firebase-tools
   visiblename: firebase-tools
-  version: 15.37.0
+  version: 15.39.0
   origversion: null
   status: outdated
   summary: Manage, and deploy your Firebase project from the command line
@@ -115,8 +115,8 @@
   binnames:
     - firebase-tools
   visiblename: firebase-tools
-  version: 15.39.0
-  origversion: 15.39.0-1mamba
+  version: 15.40.0
+  origversion: 15.40.0-1mamba
   status: newest
   summary: Command-Line Interface for Firebase
   maintainers:
@@ -129,7 +129,7 @@
   subrepo: main
   binname: firebase
   visiblename: firebase
-  version: 15.39.0
+  version: 15.40.0
   origversion: null
   status: newest
   licenses:
