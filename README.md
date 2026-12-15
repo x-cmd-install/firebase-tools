@@ -14,11 +14,11 @@ x install firebase-tools
 
 ## Code insight
 
-Total: **396,655** lines of code across **1820** files in the top 5 languages.
+Total: **398,230** lines of code across **1827** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 270,596 | 21,861 | 31,614 | 1584 |
+| TypeScript | 272,171 | 21,892 | 31,816 | 1591 |
 | Json | 119,094 | 0 | 6 | 138 |
 | JavaScript | 2,004 | 808 | 330 | 40 |
 | Tsx | 1,757 | 32 | 120 | 28 |
@@ -41,37 +41,46 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v15.39.0` (2026-12-10)
-- **Last commit**: 2026-12-12
+- **Latest**: `v15.40.0` (2026-12-14)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,505 · **Forks**: 1,304 · **Open issues**: 4,659 · **Contributors**: 431
+- **Stars**: 4,504 · **Forks**: 1,306 · **Open issues**: 4,660 · **Contributors**: 431
 
 ## Totals (cumulative)
 
-- **Releases**: 524 · **Merged PRs**: 5200 · **Open PRs**: 629 · **Closed issues**: 4151 · **Open issues**: 508 · **Commits**: 7128
+- **Releases**: 525 · **Merged PRs**: 5207 · **Open PRs**: 634 · **Closed issues**: 4154 · **Open issues**: 506 · **Commits**: 7135
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 4 | 72 | 75 | 13 | 32 | 77 |
-| last60d | 2026-10-15 | 9 | 195 | 110 | 41 | 44 | 208 |
-| 90d | 2026-09-15 | 14 | 320 | 136 | 58 | 63 | 344 |
-| last180d | 2026-06-17 | 37 | 537 | 196 | 123 | 87 | 579 |
-| 360d | 2025-12-19 | 62 | 965 | 353 | 310 | 122 | 1050 |
-| last720d | 2024-12-24 | 100 | 1748 | 468 | 706 | 194 | 1883 |
+| 30d | 2026-11-15 | 5 | 79 | 80 | 15 | 30 | 0 |
+| last60d | 2026-10-16 | 9 | 200 | 113 | 42 | 43 | 0 |
+| 90d | 2026-09-16 | 15 | 325 | 141 | 60 | 62 | 0 |
+| last180d | 2026-06-18 | 37 | 542 | 201 | 123 | 86 | 0 |
+| 360d | 2025-12-20 | 63 | 972 | 358 | 312 | 119 | 0 |
+| last720d | 2024-12-25 | 100 | 1755 | 473 | 709 | 192 | 1890 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [firebase-tools-instant-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-instant-win.exe) | 315.6 MiB | `other` |
-| [firebase-tools-linux](https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-linux) | 297.5 MiB | `other` |
-| [firebase-tools-macos](https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-macos) | 293.5 MiB | `native/darwin/x64` |
-| [firebase-tools-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.39.0/firebase-tools-win.exe) | 315.6 MiB | `other` |
+| [firebase-tools-instant-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-instant-win.exe) | 315.8 MiB | `other` |
+| [firebase-tools-linux](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-linux) | 297.8 MiB | `other` |
+| [firebase-tools-macos](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-macos) | 293.7 MiB | `native/darwin/x64` |
+| [firebase-tools-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-win.exe) | 315.8 MiB | `other` |
+
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/firebase-tools). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `15.39.0` | ⚠️ outdated |
+| Nix unstable | `15.39.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -82,4 +91,4 @@ Install metadata for firebase-tools lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:51:35Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:24:21Z._
