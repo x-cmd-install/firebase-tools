@@ -14,13 +14,13 @@ x install firebase-tools
 
 ## 代码洞察
 
-合计: **398,230** 行代码（覆盖前 5 种语言、共 **1827** 个文件）。
+合计: **395,298** 行代码（覆盖前 5 种语言、共 **1806** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 272,171 | 21,892 | 31,816 | 1591 |
-| Json | 119,094 | 0 | 6 | 138 |
-| JavaScript | 2,004 | 808 | 330 | 40 |
+| TypeScript | 271,012 | 21,868 | 31,850 | 1570 |
+| Json | 117,324 | 0 | 6 | 138 |
+| JavaScript | 2,001 | 806 | 331 | 40 |
 | Tsx | 1,757 | 32 | 120 | 28 |
 | Sh | 938 | 70 | 177 | 30 |
 
@@ -41,37 +41,46 @@ x install firebase-tools
 
 ## 发布
 
-- **最新版本**: `v15.40.0` (2026-12-14)
-- **最近提交**: 2026-12-15
+- **最新版本**: `v16.0.0` (2026-12-16)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 4,504 · **Fork**: 1,310 · **开放 issue**: 4,660 · **贡献者**: 431
+- **Star**: 4,503 · **Fork**: 1,311 · **开放 issue**: 4,662 · **贡献者**: 433
 
 ## 累计统计
 
-- **发布数**: 525 · **已合并 PR**: 5214 · **开放 PR**: 638 · **已关闭 issue**: 4154 · **开放 issue**: 506 · **提交数**: 7139
+- **发布数**: 526 · **已合并 PR**: 5223 · **开放 PR**: 631 · **已关闭 issue**: 4156 · **开放 issue**: 506 · **提交数**: 7146
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 5 | 83 | 82 | 15 | 30 | 0 |
-| last60d | 2026-10-17 | 9 | 204 | 117 | 42 | 43 | 0 |
-| 90d | 2026-09-17 | 15 | 329 | 144 | 59 | 61 | 0 |
-| last180d | 2026-06-19 | 36 | 546 | 203 | 119 | 85 | 0 |
-| 360d | 2025-12-21 | 63 | 979 | 362 | 311 | 119 | 0 |
-| last720d | 2024-12-26 | 100 | 1761 | 477 | 707 | 192 | 1894 |
+| 30d | 2026-11-17 | 6 | 83 | 77 | 15 | 30 | 95 |
+| last60d | 2026-10-18 | 10 | 213 | 114 | 43 | 43 | 226 |
+| 90d | 2026-09-18 | 15 | 320 | 139 | 59 | 62 | 362 |
+| last180d | 2026-06-20 | 37 | 555 | 199 | 120 | 86 | 597 |
+| 360d | 2025-12-22 | 64 | 987 | 356 | 313 | 119 | 1068 |
+| last720d | 2024-12-27 | 100 | 1770 | 470 | 709 | 192 | 1901 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [firebase-tools-instant-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-instant-win.exe) | 315.8 MiB | `other` |
-| [firebase-tools-linux](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-linux) | 297.8 MiB | `other` |
-| [firebase-tools-macos](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-macos) | 293.7 MiB | `native/darwin/x64` |
-| [firebase-tools-win.exe](https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-win.exe) | 315.8 MiB | `other` |
+| [firebase-tools-instant-win.exe](https://github.com/firebase/firebase-tools/releases/download/v16.0.0/firebase-tools-instant-win.exe) | 296.7 MiB | `other` |
+| [firebase-tools-linux](https://github.com/firebase/firebase-tools/releases/download/v16.0.0/firebase-tools-linux) | 278.6 MiB | `other` |
+| [firebase-tools-macos](https://github.com/firebase/firebase-tools/releases/download/v16.0.0/firebase-tools-macos) | 274.6 MiB | `native/darwin/x64` |
+| [firebase-tools-win.exe](https://github.com/firebase/firebase-tools/releases/download/v16.0.0/firebase-tools-win.exe) | 296.7 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/firebase-tools) 上共有 **12** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `15.40.0` | ⚠️ outdated |
+| Nix unstable | `15.39.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -82,4 +91,4 @@ firebase-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T12:56:16Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T05:41:04Z._
