@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,506 · **Forks**: 1,312 · **Open issues**: 4,663 · **Contributors**: 435
+- **Stars**: 4,506 · **Forks**: 1,313 · **Open issues**: 4,663 · **Contributors**: 435
 
 ## Totals (cumulative)
 
-- **Releases**: 527 · **Merged PRs**: 5232 · **Open PRs**: 678 · **Closed issues**: 4165 · **Open issues**: 498 · **Commits**: 7157
+- **Releases**: 527 · **Merged PRs**: 5232 · **Open PRs**: 695 · **Closed issues**: 4165 · **Open issues**: 498 · **Commits**: 7157
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 7 | 84 | 119 | 18 | 21 | 106 |
-| last60d | 2026-10-20 | 11 | 215 | 159 | 48 | 34 | 237 |
-| 90d | 2026-09-20 | 16 | 328 | 185 | 66 | 52 | 373 |
-| last180d | 2026-06-22 | 38 | 561 | 245 | 128 | 78 | 608 |
-| 360d | 2025-12-24 | 65 | 996 | 403 | 321 | 111 | 1079 |
-| last720d | 2024-12-29 | 100 | 1779 | 517 | 716 | 184 | 1910 |
+| 30d | 2026-11-20 | 6 | 82 | 135 | 17 | 20 | 96 |
+| last60d | 2026-10-21 | 11 | 211 | 175 | 47 | 34 | 219 |
+| 90d | 2026-09-21 | 16 | 326 | 201 | 66 | 52 | 342 |
+| last180d | 2026-06-23 | 37 | 559 | 262 | 126 | 78 | 592 |
+| 360d | 2025-12-25 | 65 | 996 | 420 | 321 | 111 | 1075 |
+| last720d | 2024-12-30 | 100 | 1778 | 534 | 716 | 183 | 1910 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for firebase-tools lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:54:37Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:44:17Z._
