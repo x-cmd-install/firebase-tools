@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 330274825,
       "digest": "sha256:c3e5d827d60adeb2120a7acda07acdfc982ff03e890286964d0455f0aeb4bcbb",
-      "download_count": 1687,
+      "download_count": 2324,
       "created_at": "2026-12-17T20:43:00Z",
       "updated_at": "2026-12-17T20:43:12Z",
       "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-instant-win.exe"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 311321374,
       "digest": "sha256:78207532fd321d63dece43cb0a226fb21bb507af6981f4d26b58eb1577e0d4cf",
-      "download_count": 2470,
+      "download_count": 3709,
       "created_at": "2026-12-17T20:43:16Z",
       "updated_at": "2026-12-17T20:43:27Z",
       "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-linux"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 307102262,
       "digest": "sha256:f17fa897383f5cb351eb5e8821f4815a2816a20d73b74a7c1ff1e5228ebc5522",
-      "download_count": 2098,
+      "download_count": 3133,
       "created_at": "2026-12-17T20:43:31Z",
       "updated_at": "2026-12-17T20:43:40Z",
       "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-macos"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 330274840,
       "digest": "sha256:ab9fab7b12d47871ca2575f477620f738c37ae088931b3be7ce67f9f302027cb",
-      "download_count": 661,
+      "download_count": 930,
       "created_at": "2026-12-17T20:43:44Z",
       "updated_at": "2026-12-17T20:43:58Z",
       "browser_download_url": "https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-win.exe"

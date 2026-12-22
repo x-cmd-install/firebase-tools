@@ -25,9 +25,9 @@
 - repo: homebrew
   srcname: firebase-cli
   visiblename: firebase-cli
-  version: 15.40.0
+  version: 16.0.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Firebase command-line tools
 - repo: nix_stable_24_05
   srcname: firebase-tools
@@ -115,9 +115,9 @@
   binnames:
     - firebase-tools
   visiblename: firebase-tools
-  version: 15.40.0
-  origversion: 15.40.0-1mamba
-  status: outdated
+  version: 16.0.1
+  origversion: 16.0.1-1mamba
+  status: newest
   summary: Command-Line Interface for Firebase
   maintainers:
     - claude@openmamba.org
@@ -129,7 +129,7 @@
   subrepo: main
   binname: firebase
   visiblename: firebase
-  version: 16.0.0
+  version: 16.0.1
   origversion: null
   status: newest
   licenses:
