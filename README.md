@@ -14,11 +14,11 @@ x install firebase-tools
 
 ## Code insight
 
-Total: **390,442** lines of code across **1821** files in the top 5 languages.
+Total: **391,106** lines of code across **1822** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 272,530 | 21,963 | 32,077 | 1584 |
+| TypeScript | 273,194 | 21,989 | 32,171 | 1585 |
 | Json | 110,936 | 0 | 6 | 138 |
 | JavaScript | 2,016 | 809 | 333 | 41 |
 | Tsx | 1,757 | 32 | 120 | 28 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,509 · **Forks**: 1,319 · **Open issues**: 4,669 · **Contributors**: 436
+- **Stars**: 4,508 · **Forks**: 1,321 · **Open issues**: 4,670 · **Contributors**: 436
 
 ## Totals (cumulative)
 
-- **Releases**: 527 · **Merged PRs**: 5236 · **Open PRs**: 693 · **Closed issues**: 4255 · **Open issues**: 414 · **Commits**: 7161
+- **Releases**: 527 · **Merged PRs**: 5237 · **Open PRs**: 694 · **Closed issues**: 4256 · **Open issues**: 414 · **Commits**: 7162
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 82 | 132 | 18 | 23 | 100 |
-| last60d | 2026-10-24 | 10 | 192 | 171 | 43 | 35 | 223 |
-| 90d | 2026-09-24 | 15 | 304 | 199 | 67 | 53 | 346 |
-| last180d | 2026-06-26 | 35 | 551 | 260 | 122 | 79 | 596 |
-| 360d | 2025-12-28 | 65 | 998 | 419 | 328 | 108 | 1079 |
-| last720d | 2025-01-02 | 100 | 1781 | 533 | 732 | 170 | 1914 |
+| 30d | 2026-11-24 | 6 | 77 | 131 | 18 | 23 | 101 |
+| last60d | 2026-10-25 | 10 | 193 | 173 | 43 | 36 | 224 |
+| 90d | 2026-09-25 | 15 | 295 | 201 | 65 | 53 | 347 |
+| last180d | 2026-06-27 | 35 | 552 | 261 | 123 | 79 | 597 |
+| 360d | 2025-12-29 | 65 | 999 | 420 | 328 | 108 | 1080 |
+| last720d | 2025-01-03 | 100 | 1781 | 534 | 733 | 170 | 1914 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for firebase-tools lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:18Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:51:40Z._
