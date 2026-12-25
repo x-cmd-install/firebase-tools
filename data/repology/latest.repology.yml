@@ -134,3 +134,27 @@
   status: newest
   licenses:
     - MIT
+- repo: vaur
+  srcname: firebase-tools
+  binname: firebase-tools
+  visiblename: firebase-tools
+  version: 15.40.0
+  origversion: 15.40.0-1
+  status: outdated
+  summary: The Firebase Command Line Tools
+  maintainers:
+    - 0x9fff00@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: firebase-tools-bin
+  binname: firebase-tools-bin
+  visiblename: firebase-tools-bin
+  version: 15.39.0
+  origversion: 15.39.0-1
+  status: outdated
+  summary: The Firebase Command Line Tools (bundled official standalone binary)
+  maintainers:
+    - attakei@aur
+  licenses:
+    - MIT
