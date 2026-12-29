@@ -2,9 +2,9 @@
   srcname: firebase-tools
   binname: firebase-tools
   visiblename: firebase-tools
-  version: 15.40.0
-  origversion: 15.40.0-1
-  status: outdated
+  version: 16.0.1
+  origversion: 16.0.1-1
+  status: newest
   summary: The Firebase Command Line Tools
   maintainers:
     - 0x9fff00@aur
@@ -14,8 +14,8 @@
   srcname: firebase-tools-bin
   binname: firebase-tools-bin
   visiblename: firebase-tools-bin
-  version: 15.39.0
-  origversion: 15.39.0-1
+  version: 15.40.0
+  origversion: 15.40.0-1
   status: outdated
   summary: The Firebase Command Line Tools (bundled official standalone binary)
   maintainers:
@@ -101,9 +101,9 @@
 - repo: nix_unstable
   srcname: firebase-tools
   visiblename: firebase-tools
-  version: 15.39.0
+  version: 16.0.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Manage, and deploy your Firebase project from the command line
   maintainers:
     - seclark@nextquestion.net
@@ -150,8 +150,8 @@
   srcname: firebase-tools-bin
   binname: firebase-tools-bin
   visiblename: firebase-tools-bin
-  version: 15.39.0
-  origversion: 15.39.0-1
+  version: 15.40.0
+  origversion: 15.40.0-1
   status: outdated
   summary: The Firebase Command Line Tools (bundled official standalone binary)
   maintainers:
